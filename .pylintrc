@@ -1,0 +1,27 @@
+# Mirrors the Compass pylint settings (max line length, score floor, disabled checks) so the lessons
+# carry over. Formatting is ruff's job; pylint only checks code.
+[MAIN]
+fail-under=10.0
+jobs=0
+py-version=3.14
+
+[MESSAGES CONTROL]
+disable=fixme,
+        missing-module-docstring,
+        no-else-return,
+        too-few-public-methods,
+        too-many-positional-arguments,
+        logging-fstring-interpolation,
+        consider-iterating-dictionary,
+        duplicate-code
+
+[FORMAT]
+max-line-length=100
+
+[BASIC]
+good-names=i,j,k,ex,_,gh
+# Test names already say what they check.
+no-docstring-rgx=^_|^test_
+
+[DESIGN]
+max-args=6
